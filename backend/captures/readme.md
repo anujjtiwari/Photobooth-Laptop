@@ -1,0 +1,1 @@
+the captured photos gets stored here for a short time.
